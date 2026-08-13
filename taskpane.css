@@ -1,0 +1,65 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 16px;
+    color: #1b1b1b;
+    background: #ffffff;
+}
+
+h1 {
+    font-size: 16px;
+    margin: 0 0 16px 0;
+}
+
+.field {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 13px;
+    padding: 6px;
+    border: 1px solid #c8c6c4;
+    border-radius: 2px;
+}
+
+button {
+    background: #0063b1;
+    color: #ffffff;
+    border: none;
+    border-radius: 2px;
+    padding: 8px 14px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+button:disabled {
+    background: #c8c6c4;
+    cursor: not-allowed;
+}
+
+#status-message {
+    font-size: 12px;
+    min-height: 16px;
+    color: #b1372e;
+}
+
+#status-message.success {
+    color: #107c10;
+}
+
+.hint {
+    font-size: 11px;
+    color: #605e5c;
+    margin-top: 20px;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Send to ACC Correspondence</title>
+    <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+    <link rel="stylesheet" href="taskpane.css" />
+</head>
+<body>
+    <div id="app-body">
+        <h1>Send to ACC Correspondence</h1>
+
+        <div class="field">
+            <label for="project-select">Project</label>
+            <select id="project-select" disabled>
+                <option>Loading projects...</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="note-input">Note (optional, added to the forwarded email)</label>
+            <textarea id="note-input" rows="4" placeholder="Optional note for the correspondence record"></textarea>
+        </div>
+
+        <button id="send-button" disabled>Prepare Forward</button>
+
+        <p id="status-message"></p>
+
+        <p class="hint">
+            This opens Outlook's Forward window addressed to the selected project's
+            Correspondence inbox. Review it and click <strong>Send</strong> in Outlook
+            to complete the submission.
+        </p>
+    </div>
+
+    <script src="taskpane.js"></script>
+</body>
+</html>
